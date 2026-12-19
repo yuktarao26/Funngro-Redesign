@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: replace with your real GitHub Pages URL after deployment
+Sitemap: https://YOUR-USERNAME.github.io/Funngro_Redesign/sitemap.xml
